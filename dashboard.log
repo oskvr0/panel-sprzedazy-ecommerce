@@ -1,0 +1,9 @@
+2026-06-08 20:33:07,213 | INFO     | src.data_loader | Loading data from /Users/oskarstaszewski/Desktop/Programowanie - k.ziolkowski/data/sales_data.csv
+2026-06-08 20:33:07,241 | INFO     | src.data_loader | Filled 89 missing quantity values with median 5.0
+2026-06-08 20:33:07,241 | INFO     | src.data_loader | Filled 96 missing discount values with 0
+2026-06-08 20:33:07,258 | INFO     | src.data_loader | Loaded 5000 rows after cleaning
+2026-06-08 20:33:07,263 | INFO     | __main__ | Filtered to 5000 rows | cats=['Books', 'Clothing', 'Electronics', 'Food & Beverage', 'Home & Garden', 'Sports'] | regions=['Central', 'East', 'North', 'South', 'West']
+2026-06-08 20:45:07,831 | INFO     | src.data_loader | Ładowanie danych z /Users/oskarstaszewski/Desktop/Programowanie - k.ziolkowski/data/sales_data.csv
+2026-06-08 20:45:07,842 | INFO     | src.data_loader | Uzupełniono 89 brakujących wartości 'ilosc' medianą 5.0
+2026-06-08 20:45:07,842 | INFO     | src.data_loader | Uzupełniono 96 brakujących wartości 'rabat' zerem
+2026-06-08 20:45:07,855 | INFO     | src.data_loader | Załadowano 5000 wierszy po czyszczeniu
